@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="420" viewBox="0 0 820 420">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410.0" y="25" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#1f2937">IS 1893:2016 Zone III Storey Shear &amp; Inter-Storey Drift Profile</text>
+<line x1="70" y1="340.1" x2="385" y2="340.1" stroke="#e5e7eb"/>
+<text x="64" y="344.1" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">1.5m</text>
+<line x1="70" y1="287.1" x2="385" y2="287.1" stroke="#e5e7eb"/>
+<text x="64" y="291.1" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">4.7m</text>
+<line x1="70" y1="234.0" x2="385" y2="234.0" stroke="#e5e7eb"/>
+<text x="64" y="238.0" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">7.9m</text>
+<line x1="70" y1="181.0" x2="385" y2="181.0" stroke="#e5e7eb"/>
+<text x="64" y="185.0" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">11.1m</text>
+<line x1="70" y1="127.9" x2="385" y2="127.9" stroke="#e5e7eb"/>
+<text x="64" y="131.9" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">14.3m</text>
+<line x1="70" y1="74.9" x2="385" y2="74.9" stroke="#e5e7eb"/>
+<text x="64" y="78.9" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">17.5m</text>
+<rect x="70" y="50" width="315" height="315" fill="none" stroke="#374151"/>
+<text x="227.5" y="405" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#111827">Storey Shear V (kN)</text>
+<text x="18" y="207.5" text-anchor="middle" transform="rotate(-90 18 207.5)" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#111827">Elevation (m)</text>
+<rect x="70" y="331.1" width="250.0" height="18" fill="#3b82f6" fill-opacity="0.82"/>
+<text x="324.0" y="344.1" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#1e3a8a">644 kN</text>
+<rect x="70" y="278.1" width="249.7" height="18" fill="#3b82f6" fill-opacity="0.82"/>
+<text x="323.7" y="291.1" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#1e3a8a">643 kN</text>
+<rect x="70" y="225.0" width="241.3" height="18" fill="#3b82f6" fill-opacity="0.82"/>
+<text x="315.3" y="238.0" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#1e3a8a">621 kN</text>
+<rect x="70" y="172.0" width="217.5" height="18" fill="#3b82f6" fill-opacity="0.82"/>
+<text x="291.5" y="185.0" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#1e3a8a">560 kN</text>
+<rect x="70" y="118.9" width="170.5" height="18" fill="#3b82f6" fill-opacity="0.82"/>
+<text x="244.5" y="131.9" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#1e3a8a">439 kN</text>
+<rect x="70" y="65.9" width="92.7" height="18" fill="#3b82f6" fill-opacity="0.82"/>
+<text x="166.7" y="78.9" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#1e3a8a">239 kN</text>
+<line x1="475.0" y1="50" x2="475.0" y2="365" stroke="#e5e7eb"/>
+<text x="475.0" y="381" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">0.000</text>
+<line x1="545.0" y1="50" x2="545.0" y2="365" stroke="#e5e7eb"/>
+<text x="545.0" y="381" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">0.001</text>
+<line x1="615.0" y1="50" x2="615.0" y2="365" stroke="#e5e7eb"/>
+<text x="615.0" y="381" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">0.002</text>
+<line x1="685.0" y1="50" x2="685.0" y2="365" stroke="#e5e7eb"/>
+<text x="685.0" y="381" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">0.003</text>
+<line x1="755.0" y1="50" x2="755.0" y2="365" stroke="#e5e7eb"/>
+<text x="755.0" y="381" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#4b5563">0.004</text>
+<line x1="475" y1="340.1" x2="790" y2="340.1" stroke="#e5e7eb"/>
+<line x1="475" y1="287.1" x2="790" y2="287.1" stroke="#e5e7eb"/>
+<line x1="475" y1="234.0" x2="790" y2="234.0" stroke="#e5e7eb"/>
+<line x1="475" y1="181.0" x2="790" y2="181.0" stroke="#e5e7eb"/>
+<line x1="475" y1="127.9" x2="790" y2="127.9" stroke="#e5e7eb"/>
+<line x1="475" y1="74.9" x2="790" y2="74.9" stroke="#e5e7eb"/>
+<rect x="475" y="50" width="315" height="315" fill="none" stroke="#374151"/>
+<text x="632.5" y="405" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#111827">Inter-Storey Drift Ratio (Delta / h)</text>
+<line x1="755.0" y1="50" x2="755.0" y2="365" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="751.0" y="64" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#dc2626">IS 1893 Limit = 0.004</text>
+<polyline fill="none" stroke="#059669" stroke-width="2.2" points="501.6,340.1 556.9,287.1 570.1,234.0 562.4,181.0 543.4,127.9 516.2,74.9"/>
+<polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4,2" points="501.1,340.1 555.6,287.1 568.5,234.0 561.2,181.0 542.7,127.9 516.1,74.9"/>
+<circle cx="501.6" cy="340.1" r="3.2" fill="#059669"/>
+<circle cx="556.9" cy="287.1" r="3.2" fill="#059669"/>
+<circle cx="570.1" cy="234.0" r="3.2" fill="#059669"/>
+<circle cx="562.4" cy="181.0" r="3.2" fill="#059669"/>
+<circle cx="543.4" cy="127.9" r="3.2" fill="#059669"/>
+<circle cx="516.2" cy="74.9" r="3.2" fill="#059669"/>
+<circle cx="501.1" cy="340.1" r="3.0" fill="#d97706"/>
+<circle cx="555.6" cy="287.1" r="3.0" fill="#d97706"/>
+<circle cx="568.5" cy="234.0" r="3.0" fill="#d97706"/>
+<circle cx="561.2" cy="181.0" r="3.0" fill="#d97706"/>
+<circle cx="542.7" cy="127.9" r="3.0" fill="#d97706"/>
+<circle cx="516.1" cy="74.9" r="3.0" fill="#d97706"/>
+<rect x="622.0" y="86" width="112" height="44" fill="#ffffff" fill-opacity="0.92" stroke="#d1d5db"/>
+<line x1="630.0" y1="100" x2="648.0" y2="100" stroke="#059669" stroke-width="2.2"/>
+<text x="654.0" y="104" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#111827">EQ-X Drift</text>
+<line x1="630.0" y1="117" x2="648.0" y2="117" stroke="#d97706" stroke-width="2.2" stroke-dasharray="4,2"/>
+<text x="654.0" y="121" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#111827">EQ-Z Drift</text>
+</svg>
