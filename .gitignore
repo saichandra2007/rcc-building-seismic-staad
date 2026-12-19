@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# STAAD.Pro temporary run outputs if opened in model/
+model/*.ANL
+model/*.anl
+model/*.dbs
+model/*.dbi
+model/*.err
+model/*.fil
+model/*.mat
+model/*.std.bak
+model/*.up
+model/*.rea
+model/*.sec
+model/*.bmd
+model/*.sfd
+model/*.slb
+model/*.std.~*
